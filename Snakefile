@@ -103,6 +103,9 @@ include: "rules/solve.smk"
 include: "rules/postprocess.smk"
 include: "rules/development.smk"
 
+if config.get("nopo", {}).get("enable"):
+    include: "nopo/nopo.smk"
+
 
 # Define output categories based on foresight mode
 # This follows the same pattern as postprocess.smk for consistency

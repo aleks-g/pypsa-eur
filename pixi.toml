@@ -118,6 +118,10 @@ snakemake-logger-plugin-pypsa = ">=0.1.0"
 pydeflate = ">=2.3.4"
 snakemake-logger-plugin-snkmt = "==0.1.6" # For better pypsa-app integration
 
+[pypi-dependencies]
+nopo = { path = "nopo", editable = true }
+mga4all = { git = "https://github.com/MGA4all/MGA4all_algorithms", rev = "1ed8901" }
+
 [target.unix.dependencies]
 snakemake-executor-plugin-slurm = ">=1.9.2"
 
